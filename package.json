@@ -1,8 +1,11 @@
 {
-  "name": "luma-mcp-server",
+  "name": "@iflow-mcp/fal-mcp-server",
   "version": "1.0.0",
   "description": "MCP server for Luma video generation",
   "type": "module",
+  "bin": {
+    "fal-mcp-server": "build/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node build/index.js"
